@@ -46,5 +46,8 @@
   "Choose an entity first.": "Home Assistant shared Objective-C client",
   "Action data must be a JSON object, for example {\"brightness_pct\": 50}.": "Home Assistant shared Objective-C client",
   "Choose the target in the entity list, not in action data.": "Home Assistant shared Objective-C client",
-  "Choose a valid Home Assistant action.": "Home Assistant shared Objective-C client"
+  "Choose a valid Home Assistant action.": "Home Assistant shared Objective-C client",
+  "On": "Status of a light: switched on (an adjective, not a preposition).",
+  "Off": "Status of a light: switched off.",
+  "Forget": "Button that removes a saved light from Turn Touch until it is found again."
 }
