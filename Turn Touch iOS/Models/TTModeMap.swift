@@ -60,6 +60,7 @@ class TTModeMap: NSObject {
             "TTModeMusic",
             "TTModeHue",
             "TTModeNanoleaf",
+            "TTModeTwinkly",
 //            "TTModeSpotify",
             "TTModeWemo",
             "TTModeKasa",
