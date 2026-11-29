@@ -26,7 +26,8 @@
   ],
   "1 minute": [
     "Turn Touch iOS/Modes/Hue/TTModeHueSleepOptions.swift",
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "1 room": [
     "Turn Touch iOS/Modes/Hue/TTModeHueConnected.swift"
@@ -36,7 +37,8 @@
   ],
   "1 second": [
     "Turn Touch iOS/Modes/Hue/TTModeHueSleepOptions.swift",
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "12 actions": [
     "Turn Touch iOS/Views/Main/TTSettingsPopover.swift"
@@ -211,6 +213,12 @@
   "Build number": [
     "Settings.bundle:Title"
   ],
+  "Built-in effect": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyDevice.swift"
+  ],
+  "Built-in effect {0}": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyDevice.swift"
+  ],
   "Button": [
     "Turn Touch iOS/Modes/Bose/Base.lproj/TTModeBoseConnecting.xib:YnL-0c-gjt.normalTitle",
     "Turn Touch iOS/Modes/Hue/Base.lproj/TTModeHueBridge.xib:N1L-Zw-odV.normalTitle",
@@ -244,6 +252,7 @@
     "Turn Touch iOS/Modes/Kasa/TTModeKasaConnected.swift",
     "Turn Touch iOS/Modes/Kasa/TTModeKasaDeviceSwitchOptions.swift",
     "Turn Touch iOS/Modes/Portable/TTMobileBrowser.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
     "Turn Touch iOS/TTLocalization.swift",
     "Turn Touch iOS/Views/Batch actions/TTAddActionButtonView.swift",
     "Turn Touch iOS/Views/Main/TTDeviceTitleView.swift",
@@ -266,6 +275,9 @@
   ],
   "Change API key...": [
     "Turn Touch iOS/Modes/Govee/TTModeGoveeDeviceSwitchOptions.swift"
+  ],
+  "Checking...": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Child's pose": [
     "Turn Touch iOS/Modes/Yoga/TTModeYoga.swift"
@@ -477,6 +489,7 @@
     "Turn Touch iOS/Modes/Hue/TTModeHue.swift"
   ],
   "Delete": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
     "Turn Touch iOS/Views/Batch actions/TTBatchActionHeaderView.swift"
   ],
   "Designed and built in San Francisco": [
@@ -525,6 +538,8 @@
   "Double tap": [
     "Application-owned status or selector label; translated only at rendering, never in state comparisons.",
     "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
     "Turn Touch iOS/Views/Main/TTModeTab.swift",
     "Turn Touch iOS/Modes/Hue/Base.lproj/TTModeHueSceneOptions.xib:BJi-uJ-ihJ.text",
     "Turn Touch iOS/Modes/Hue/Base.lproj/TTModeHueSleepOptions.xib:XgR-3t-wco.text",
@@ -558,11 +573,22 @@
   "East": [
     "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift"
   ],
+  "Edit": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
+  "Edit group": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
   "Effect": [
     "Application-owned status or selector label; translated only at rendering, never in state comparisons."
   ],
   "Effect 2": [
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
+  ],
+  "Effects saved on your lights in the Twinkly app appear here.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Email": [
     "Turn Touch iOS/Modes/Kasa/TTModeKasaConnected.swift",
@@ -642,6 +668,9 @@
   "Find your Phillips Hue": [
     "Turn Touch iOS/Modes/Hue/Base.lproj/TTModeHueConnect.xib:S8h-Mm-O7v.text"
   ],
+  "Find your Twinkly lights": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
   "Firmware: v{0}": [
     "Turn Touch iOS/Views/Main/TTDeviceTitleView.swift"
   ],
@@ -653,6 +682,10 @@
   ],
   "Follow @turntouch on Twitter": [
     "Turn Touch iOS/Views/Modal/TTAboutViewController.swift"
+  ],
+  "Forget": [
+    "Button that removes a saved light from Turn Touch until it is found again.",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Forget this remote": [
     "Turn Touch iOS/Views/Main/TTDeviceTitleView.swift"
@@ -673,6 +706,18 @@
     "Turn Touch iOS/Modes/Govee/TTModeGoveeConnected.swift",
     "Turn Touch iOS/Modes/Govee/TTModeGoveeDeviceSwitchOptions.swift",
     "Turn Touch iOS/Modes/Govee/Base.lproj/TTModeGoveeConnect.xib:api-key-fld.placeholder"
+  ],
+  "Group": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
+  "Group name": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
+  "Groups": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "HELP": [
     "Turn Touch iOS/Views/Main/TTSettingsPopover.swift"
@@ -722,9 +767,6 @@
   "Home Assistant address": [
     "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift"
   ],
-  "Home Assistant comes to Turn Touch. Connect your home, browse devices, scenes, scripts, and automations, and assign actions to your remote buttons. Refreshed icons for TP-Link Kasa, Nanoleaf, and Govee and clearer labels make setup easier.": [
-    "Store whats-new; maximum=4000 characters"
-  ],
   "Home Assistant menu": [
     "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift"
   ],
@@ -752,10 +794,14 @@
   ],
   "Immediate": [
     "Turn Touch iOS/Modes/Hue/TTModeHueSleepOptions.swift",
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "In order to have your remote automatically connect, please open this app's settings and set location access to 'Always'.": [
     "Turn Touch iOS/AppDelegate.swift"
+  ],
+  "Included in a selected group.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Invalid API key": [
     "Application-owned status or selector label; translated only at rendering, never in state comparisons."
@@ -823,13 +869,19 @@
     "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift"
   ],
   "Lights": [
-    "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift"
+    "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Lights and scenes": [
     "Turn Touch iOS/Modes/Hue/TTModeHue.swift"
   ],
   "Lights off": [
     "Turn Touch iOS/Modes/Hue/TTModeHue.swift"
+  ],
+  "Lights: {0}": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Like changing the lights, playing music, or turning up the volume": [
     "Turn Touch iOS/Views/Modal/TTFTUXView.swift"
@@ -848,6 +900,9 @@
     "Info.plist:NSLocationAlwaysUsageDescription",
     "Info.plist:NSLocationWhenInUseUsageDescription"
   ],
+  "Looking on your Wi-Fi network.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
   "Low lunge pose": [
     "Turn Touch iOS/Modes/Yoga/TTModeYoga.swift"
   ],
@@ -856,10 +911,17 @@
   ],
   "Lower brightness": [
     "Turn Touch iOS/Modes/Hue/TTModeHue.swift",
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
   ],
   "Lower saturation": [
     "Turn Touch iOS/Modes/Hue/TTModeHue.swift"
+  ],
+  "Make sure your Twinkly lights are plugged in and connected to the same Wi-Fi network as this iPad.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
+  "Make sure your Twinkly lights are plugged in and connected to the same Wi-Fi network as this iPhone.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Media players": [
     "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift"
@@ -903,6 +965,9 @@
   "Mute music": [
     "Turn Touch iOS/Modes/Music/TTModeMusic.swift"
   ],
+  "Name the group and choose its lights.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
   "Nanoleaf": [
     "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
     "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafConnected.swift"
@@ -919,6 +984,12 @@
     "Turn Touch iOS/Modes/Hue/API/HueBridgeAuthenticator.swift",
     "Turn Touch iOS/Modes/Hue/API/HueBridgeDiscovery.swift"
   ],
+  "New group": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
+  "New group...": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
   "News": [
     "Turn Touch iOS/Modes/Portable/TTPortableModes.swift"
   ],
@@ -929,6 +1000,9 @@
   "Next": [
     "Turn Touch iOS/Modes/Yoga/TTModeYoga.swift",
     "Turn Touch iOS/Views/Modal/Base.lproj/TTModalButton.xib:uzm-Wu-VJJ.text"
+  ],
+  "Next effect": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
   ],
   "Next site": [
     "Turn Touch iOS/Modes/Portable/TTPortableModes.swift"
@@ -974,6 +1048,9 @@
   "No Nanoleaf devices found": [
     "Application-owned status or selector label; translated only at rendering, never in state comparisons."
   ],
+  "No Twinkly lights found": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
+  ],
   "No URL specified": [
     "Turn Touch iOS/Modes/Custom/TTModeCustom.swift",
     "Turn Touch iOS/Modes/Custom/TTModeCustom.swift"
@@ -987,6 +1064,12 @@
   ],
   "No data received": [
     "Turn Touch iOS/Modes/Govee/GoveeAPIClient.swift"
+  ],
+  "No effects found": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
+  "No effects found yet. Make sure your lights are on the network, then refresh.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "No matching entities": [
     "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift"
@@ -1012,6 +1095,9 @@
   "Not authenticated with Hue Bridge": [
     "Turn Touch iOS/Modes/Hue/API/HueAPIClient.swift"
   ],
+  "Not responding": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
   "Not yet hit": [
     "Turn Touch iOS/Modes/Custom/TTModeCustomURLOptions.swift",
     "Turn Touch iOS/Modes/Custom/TTModeCustomURLOptions.swift",
@@ -1024,6 +1110,16 @@
   ],
   "OK / Next": [
     "Turn Touch iOS/Modes/Portable/TTPortableModes.swift"
+  ],
+  "Off": [
+    "Status of a light: switched off.",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
+  "On": [
+    "Status of a light: switched on (an adjective, not a preposition).",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Only at turntouch.com": [
     "Turn Touch iOS/Views/Modal/TTAboutViewController.swift"
@@ -1068,6 +1164,9 @@
     "Turn Touch iOS/Views/Modal/TTPairingViewController.swift",
     "Turn Touch iOS/Views/Modal/TTPairingViewController.swift",
     "Turn Touch iOS/Views/Modal/Base.lproj/TTPairingViewController.xib:lJr-fU-0wG.text"
+  ],
+  "Partly on": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Password": [
     "Turn Touch iOS/Modes/Kasa/TTModeKasaConnected.swift",
@@ -1115,6 +1214,10 @@
     "Turn Touch iOS/Modes/Sonos/TTModeSonos.swift",
     "Turn Touch iOS/Modes/Spotify/TTModeSpotify.swift"
   ],
+  "Playlist": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyDevice.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyDevice.swift"
+  ],
   "Please give Turn Touch permission to use the camera. Go to Settings > Camera": [
     "Turn Touch iOS/Modes/Camera/TTModeCameraViewController.swift"
   ],
@@ -1153,6 +1256,9 @@
   "Previous": [
     "Turn Touch iOS/Modes/Yoga/TTModeYoga.swift"
   ],
+  "Previous effect": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
+  ],
   "Previous site": [
     "Turn Touch iOS/Modes/Portable/TTPortableModes.swift"
   ],
@@ -1176,7 +1282,8 @@
   ],
   "Raise brightness": [
     "Turn Touch iOS/Modes/Hue/TTModeHue.swift",
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
   ],
   "Raise saturation": [
     "Turn Touch iOS/Modes/Hue/TTModeHue.swift"
@@ -1197,7 +1304,8 @@
     "Turn Touch iOS/Modes/Portable/TTPortableModes.swift"
   ],
   "Refresh": [
-    "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift"
+    "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Refresh devices": [
     "Turn Touch iOS/Modes/Govee/Base.lproj/TTModeGoveeConnected.xib:tzo-RQ-7oz.normalTitle"
@@ -1217,11 +1325,15 @@
     "Turn Touch iOS/Modes/Wemo/TTModeWemoDeviceSwitchOptions.swift"
   ],
   "Rename": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
     "Turn Touch iOS/Views/Actions/TTActionTitleView.swift",
     "Turn Touch iOS/Views/Main/TTDeviceTitleView.swift"
   ],
   "Rename action": [
     "Turn Touch iOS/Views/Actions/TTActionTitleView.swift"
+  ],
+  "Rename group": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Rename remote": [
     "Turn Touch iOS/Views/Main/TTDeviceTitleView.swift",
@@ -1284,7 +1396,8 @@
     "Turn Touch iOS/Modes/Govee/TTModeGoveeConnected.swift",
     "Turn Touch iOS/Modes/Govee/TTModeGoveeDeviceSwitchOptions.swift",
     "Turn Touch iOS/Modes/Kasa/TTModeKasaConnected.swift",
-    "Turn Touch iOS/Modes/Kasa/TTModeKasaDeviceSwitchOptions.swift"
+    "Turn Touch iOS/Modes/Kasa/TTModeKasaDeviceSwitchOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Save photo": [
     "Turn Touch iOS/Modes/Camera/TTModeCamera.swift",
@@ -1293,6 +1406,13 @@
   ],
   "Save video": [
     "Turn Touch iOS/Modes/Camera/TTModeCamera.swift"
+  ],
+  "Saved effect": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyDevice.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyDevice.swift"
+  ],
+  "Saved effect {0}": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyDevice.swift"
   ],
   "Scan for devices": [
     "Turn Touch iOS/Modes/Bose/Base.lproj/TTModeBoseConnected.xib:DQV-FF-phP.normalTitle",
@@ -1343,6 +1463,9 @@
   "Search for Sonos speakers...": [
     "Turn Touch iOS/Modes/Sonos/Base.lproj/TTModeSonosConnect.xib:5z8-dd-EfZ.normalTitle"
   ],
+  "Search for Twinkly lights": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
   "Search for Wemo devices...": [
     "Turn Touch iOS/Modes/Wemo/Base.lproj/TTModeWemoConnect.xib:5z8-dd-EfZ.normalTitle"
   ],
@@ -1353,6 +1476,9 @@
     "Turn Touch iOS/Modes/Bose/TTModeBoseDeviceSpeakerOptions.swift",
     "Turn Touch iOS/Modes/Kasa/TTModeKasaDeviceSwitchOptions.swift",
     "Turn Touch iOS/Modes/Wemo/TTModeWemoDeviceSwitchOptions.swift"
+  ],
+  "Search for new lights": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Searching for Bose speakers...": [
     "Turn Touch iOS/Modes/Bose/TTModeBoseDeviceSpeakerOptions.swift"
@@ -1379,6 +1505,10 @@
   ],
   "Searching for Sonos speakers...": [
     "Turn Touch iOS/Modes/Sonos/Base.lproj/TTModeSonosConnecting.xib:n3K-Tv-sO5.text"
+  ],
+  "Searching for Twinkly lights...": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "Searching for Wemo devices...": [
     "Turn Touch iOS/Modes/Wemo/TTModeWemoDeviceSwitchOptions.swift",
@@ -1454,6 +1584,8 @@
   "Single tap": [
     "Application-owned status or selector label; translated only at rendering, never in state comparisons.",
     "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift",
     "Turn Touch iOS/Views/Main/TTModeTab.swift",
     "Turn Touch iOS/Modes/Hue/Base.lproj/TTModeHueSceneOptions.xib:2Eu-vA-Pmt.text",
     "Turn Touch iOS/Modes/Hue/Base.lproj/TTModeHueSleepOptions.xib:FLT-Da-zeL.text",
@@ -1466,11 +1598,13 @@
   ],
   "Sleep": [
     "Turn Touch iOS/Modes/Hue/TTModeHue.swift",
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
   ],
   "Sleep fast": [
     "Turn Touch iOS/Modes/Hue/TTModeHue.swift",
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
   ],
   "Smart lights and devices": [
     "Turn Touch iOS/Modes/Govee/TTModeGovee.swift"
@@ -1480,6 +1614,9 @@
   ],
   "Smart power meter and outlet": [
     "Turn Touch iOS/Modes/Wemo/TTModeWemo.swift"
+  ],
+  "Solid color": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyDevice.swift"
   ],
   "Sonos": [
     "Turn Touch iOS/Modes/Sonos/TTModeSonos.swift"
@@ -1501,6 +1638,12 @@
   ],
   "Starting discovery...": [
     "Turn Touch iOS/Modes/Kasa/TTModeKasaConnecting.swift"
+  ],
+  "Stop controlling this light. Searching again finds it.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
+  "String lights and effects": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
   ],
   "Strong": [
     "Turn Touch iOS/Modes/Hue/Base.lproj/TTModeHueRandomOptions.xib:Spe-eg-tMF.segmentTitles[2]",
@@ -1594,6 +1737,12 @@
   "Thermostat": [
     "Turn Touch iOS/Modes/Ifttt/Base.lproj/TTModeIftttConnected.xib:bd1-fL-FoJ.text"
   ],
+  "These lights are synced as a group in the Twinkly app, which manages its lights.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
+  "These lights are synced as a group in the Twinkly app.": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
+  ],
   "This Home Assistant user does not have permission for that action.": [
     "Home Assistant shared Objective-C client"
   ],
@@ -1612,7 +1761,8 @@
     "Turn Touch iOS/Modes/Wemo/TTModeWemo.swift"
   ],
   "Toggle on/off": [
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
   ],
   "Toggle slides": [
     "Turn Touch iOS/Modes/Portable/TTPortableModes.swift"
@@ -1624,7 +1774,9 @@
     "Turn Touch iOS/Modes/Ifttt/TTModeIfttt.swift"
   ],
   "Trigger effect": [
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
   ],
   "Trigger scene": [
     "Turn Touch iOS/Modes/HomeKit/TTModeHomeKit.swift",
@@ -1661,13 +1813,21 @@
     "Turn Touch iOS/Modes/Govee/TTModeGovee.swift",
     "Turn Touch iOS/Modes/Kasa/TTModeKasa.swift",
     "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift",
     "Turn Touch iOS/Modes/Wemo/TTModeWemo.swift"
   ],
   "Turn on": [
     "Turn Touch iOS/Modes/Govee/TTModeGovee.swift",
     "Turn Touch iOS/Modes/Kasa/TTModeKasa.swift",
     "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleaf.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift",
     "Turn Touch iOS/Modes/Wemo/TTModeWemo.swift"
+  ],
+  "Twinkly": [
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinkly.swift"
+  ],
+  "Twinkly comes to Turn Touch. Find your Twinkly lights on Wi-Fi, see what each one is playing, and control them from your remote: turn them on or off, play a saved effect or skip to the next one, dim, brighten, and fade to sleep. Control all your lights, chosen lights, or groups, including groups from the Twinkly app.": [
+    "Store whats-new; maximum=4000 characters"
   ],
   "URL": [
     "Turn Touch iOS/Modes/Custom/Base.lproj/TTModeCustomURLOptions.xib:8Gh-Bt-PUL.text",
@@ -1865,7 +2025,8 @@
   ],
   "{0} minutes": [
     "Turn Touch iOS/Modes/Hue/TTModeHueSleepOptions.swift",
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "{0} now runs “{1}”.": [
     "Turn Touch iOS/Modes/HomeAssistant/TTModeHomeAssistant.swift"
@@ -1878,7 +2039,8 @@
   ],
   "{0} seconds": [
     "Turn Touch iOS/Modes/Hue/TTModeHueSleepOptions.swift",
-    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift"
+    "Turn Touch iOS/Modes/Nanoleaf/TTModeNanoleafSleepOptions.swift",
+    "Turn Touch iOS/Modes/Twinkly/TTModeTwinklyOptions.swift"
   ],
   "— Charlotte Perkins Gilman, 1903": [
     "Turn Touch iOS/Views/Modal/Base.lproj/TTAboutViewController.xib:Hdy-58-24f.text"

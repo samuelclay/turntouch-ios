@@ -124,11 +124,11 @@ class TTModeGovee: TTMode, GoveeAPIClientDelegate {
     // MARK: - Action Images
 
     func imageTTModeGoveeDeviceOn() -> String {
-        return "hue_on"
+        return "electrical_connected"
     }
 
     func imageTTModeGoveeDeviceOff() -> String {
-        return "hue_off"
+        return "electrical_disconnected"
     }
 
     func imageTTModeGoveeDeviceToggle() -> String {
@@ -136,11 +136,11 @@ class TTModeGovee: TTMode, GoveeAPIClientDelegate {
     }
 
     func imageTTModeGoveeBrightnessUp() -> String {
-        return "hue_brightness"
+        return "hue_brightness_up"
     }
 
     func imageTTModeGoveeBrightnessDown() -> String {
-        return "hue_brightness"
+        return "hue_brightness_down"
     }
 
     // MARK: - Defaults
