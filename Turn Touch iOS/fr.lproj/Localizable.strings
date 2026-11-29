@@ -227,7 +227,6 @@
 "Home Assistant accepted the action." = "Home Assistant a accepté l’action.";
 "Home Assistant action" = "Action Home Assistant";
 "Home Assistant address" = "Adresse Home Assistant";
-"Home Assistant comes to Turn Touch. Connect your home, browse devices, scenes, scripts, and automations, and assign actions to your remote buttons. Refreshed icons for TP-Link Kasa, Nanoleaf, and Govee and clearer labels make setup easier." = "Home Assistant arrive sur Turn Touch. Connectez votre maison, parcourez les appareils, scènes, scripts et automatisations, puis attribuez des actions aux boutons de votre télécommande. Les nouvelles icônes de TP-Link Kasa, Nanoleaf et Govee et des libellés plus clairs facilitent la configuration.";
 "Home Assistant menu" = "Menu Home Assistant";
 "Home Assistant returned HTTP %ld. Check the action and its required fields." = "Home Assistant a renvoyé HTTP %ld. Vérifiez l’action et les champs requis.";
 "Home Assistant returned an invalid sign-in response." = "Home Assistant a renvoyé une réponse de connexion invalide.";
@@ -531,6 +530,7 @@
 "Turn off" = "Éteindre";
 "Turn on" = "Allumer";
 "Twinkly" = "Twinkly";
+"Twinkly comes to Turn Touch. Find your Twinkly lights on Wi-Fi, see what each one is playing, and control them from your remote: turn them on or off, play a saved effect or skip to the next one, dim, brighten, and fade to sleep. Control all your lights, chosen lights, or groups, including groups from the Twinkly app." = "Twinkly arrive sur Turn Touch. Retrouvez vos lumières Twinkly sur le Wi-Fi, découvrez ce qu’elles affichent et contrôlez-les depuis votre télécommande : allumez-les ou éteignez-les, lancez un effet enregistré ou passez au suivant, baissez ou augmentez la luminosité, et faites-les s’éteindre progressivement. Contrôlez toutes vos lumières, celles de votre choix ou des groupes, y compris ceux créés dans l’app Twinkly.";
 "URL" = "URL";
 "Uh Oh..." = "Oh non…";
 "Unknown Device" = "Appareil inconnu";

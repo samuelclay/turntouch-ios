@@ -4,5 +4,5 @@
   "screenshot-caption": "喜爱的操作，一触即达",
   "subtitle": "木质遥控器",
   "title": "Turn Touch",
-  "whats-new": "Turn Touch 现已支持 Home Assistant。连接您的家，浏览设备、场景、脚本和自动化，并为遥控器按钮分配操作。TP-Link Kasa、Nanoleaf 和 Govee 的全新图标以及更清晰的标签让设置更加轻松。"
+  "whats-new": "Twinkly 已接入 Turn Touch。通过 Wi-Fi 查找 Twinkly 灯，查看每盏灯当前播放的效果，并用遥控器控制：开关灯、播放已保存的效果或切换到下一个、调暗、调亮，以及渐暗熄灯。可控制所有灯、指定的灯或分组，包括 Twinkly app 中的分组。"
 }
